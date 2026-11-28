@@ -1,32 +1,101 @@
-# React + TypeScript + Vite
+# nassauTickets — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Interface web do sistema de controle de atendimento para um laboratório de análises clínicas.
 
-Currently, two official plugins are available:
+## Tecnologias
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React
+- TypeScript
+- Vite
+- CSS
 
-## React Compiler
+## Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+O frontend disponibiliza as interfaces necessárias para os diferentes perfis de utilização:
 
-## Expanding the Oxlint configuration
+- **Totem:** emissão de senhas prioritárias (SP), gerais (SG) e para retirada de exames (SE).
+- **Painel público:** acompanhamento das chamadas e identificação dos guichês.
+- **Área do atendente:** gerenciamento das chamadas e realização dos atendimentos.
+- **Área do gestor:** acesso às funcionalidades administrativas e aos relatórios.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## Requisitos
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+- Node.js 22.13 ou superior.
+- npm.
+- Backend do nassauTickets em execução.
+
+## Instalação
+
+Dentro da pasta `frontend`, execute:
+
+```bash
+npm install
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Execução em desenvolvimento
+
+```bash
+npm run dev
+```
+
+A aplicação estará disponível, por padrão, em:
+
+```text
+http://localhost:5173
+```
+
+## Compilação para produção
+
+Para verificar os tipos e gerar a versão de produção:
+
+```bash
+npm run build
+```
+
+Para visualizar localmente a versão compilada:
+
+```bash
+npm run preview
+```
+
+## Comunicação com o backend
+
+O frontend realiza requisições HTTP para a API REST disponibilizada pelo backend do projeto.
+
+Antes de utilizar as funcionalidades que dependem do servidor, certifique-se de que o backend esteja em execução.
+
+Por padrão, a API utiliza a porta `3001`.
+
+## Estrutura geral
+
+```text
+frontend/
+├── public/
+├── src/
+│   ├── components/
+│   ├── services/
+│   ├── types/
+│   ├── App.tsx
+│   ├── App.css
+│   └── main.tsx
+├── index.html
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
+```
+
+*Observação: a estrutura pode variar conforme a organização atual dos componentes e serviços do projeto.*
+
+## Responsividade e acessibilidade
+
+A interface foi desenvolvida para funcionar em computadores, tablets e celulares, considerando:
+
+- Layout adaptável a diferentes tamanhos de tela.
+- Elementos de navegação intuitivos.
+- Formulários com identificação dos campos.
+- Indicação visual de foco para navegação por teclado.
+- Mensagens de orientação para o usuário.
+
+## Projeto
+
+O frontend faz parte do projeto acadêmico **nassauTickets**, desenvolvido para organizar e facilitar o atendimento em um laboratório de análises clínicas.
