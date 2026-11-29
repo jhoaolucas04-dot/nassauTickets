@@ -198,7 +198,8 @@ nassauTickets/
 │
 ├── backend/
 │   ├── server.mjs
-│   └── tickets.sqlite
+│   ├── test.mjs
+│   └── package.json
 │
 ├── frontend/
 │   ├── public/
