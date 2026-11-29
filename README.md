@@ -1,6 +1,9 @@
 # nassauTickets
 
 **Sistema Web de Controle de Atendimento para um Laboratório de Análises Clínicas.**
+## Vídeo demonstrativo
+
+[Baixar vídeo de demonstração do sistema](video_demo/demovideo.mp4)
 
 ## 1. Descrição
 
