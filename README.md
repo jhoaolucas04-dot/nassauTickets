@@ -196,6 +196,7 @@ O ciclo de prioridades foi implementado como **SP → SE → SP → SG**, respei
 
 ## 9. Estrutura do projeto
 
+
 ```text
 nassauTickets/
 │
@@ -205,23 +206,38 @@ nassauTickets/
 │   └── package.json
 │
 ├── frontend/
-│   ├── public/
 │   ├── src/
-│   │   ├── components/
-│   │   ├── services/
-│   │   ├── types/
 │   │   ├── App.tsx
+│   │   ├── App.css
+│   │   ├── index.css
 │   │   └── main.tsx
+│   ├── index.html
 │   ├── package.json
-│   └── vite.config.ts
+│   ├── package-lock.json
+│   ├── tsconfig.json
+│   ├── tsconfig.app.json
+│   ├── tsconfig.node.json
+│   ├── vite.config.ts
+│   └── README.md
 │
 ├── docs/
 │   ├── branding/
+│   │   └── identidade.md
 │   ├── mer/
+│   │   └── modelo.md
 │   ├── mockups/
+│   │   └── telas.md
 │   ├── models/
 │   │   └── uml/
+│   │       └── diagramas.md
 │   └── requirements/
+│       ├── requisitos.md
+│       ├── testes.md
+│       ├── Atividade - Sistema para controle de atendimento.pdf
+│       └── Sistema para controle de atendimento.pdf
+│
+├── Video_demo/
+│   └── demovideo.mp4
 │
 ├── .gitignore
 ├── LICENSE
