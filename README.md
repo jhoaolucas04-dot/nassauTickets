@@ -264,7 +264,7 @@ As implementações são realizadas na branch `dev` e posteriormente integradas 
 | Jhoão Lucas | 01848181 | Scrum Master e Desenvolvedor |
 | Caio Dourado | 01795587 | Desenvolvedor|
 | Inaldo Neto | 01799355 | Desenvolvedor e Documentador |
-| Thomas Victor | 01613686 | Desenvolvedor e Teste|
+| Thomas Victor | 01613686 | Tester |
 | Matheus Jones | 01778060 | Desenvolvedor e Apresentador|
 
 ## 13. Licença
