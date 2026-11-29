@@ -258,11 +258,11 @@ As implementações são realizadas na branch `dev` e posteriormente integradas 
 
 | Nome | Matrícula | Papel |
 |---|---|---|
-| Jhoão Lucas | 01848181 | Scrum  desenvolvedor |
-| Caio Dourado | 01795587 | Scrum|
-| Inaldo Neto | 01799355 | Desenvolvedor e documentador |
-| Thomas Victor | 01613686 | Desenvolvedor |
-| Matheus Jones | 01778060 | Testador e desenvolvedor |
+| Jhoão Lucas | 01848181 | Scrum Master e Desenvolvedor |
+| Caio Dourado | 01795587 | Desenvolvedor|
+| Inaldo Neto | 01799355 | Desenvolvedor e Documentador |
+| Thomas Victor | 01613686 | Desenvolvedor e Teste|
+| Matheus Jones | 01778060 | Desenvolvedor e Apresentador|
 
 ## 13. Licença
 
